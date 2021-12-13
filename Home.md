@@ -9,5 +9,11 @@ Simply put, Bloc++ is a CLI-based editor. Specifically, focusing on the programm
 - Auto-closing of the brackets for better coding experience
 - Search functionality to search for keywords in the documentation
 
+
+
 More features and how to use this software will be added soon. Stay tuned!
+
+## How to use Bloc++?
+
+- [[User Manual]]
 
