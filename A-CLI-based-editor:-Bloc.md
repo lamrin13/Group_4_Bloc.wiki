@@ -14,4 +14,5 @@ More features and how to use this software will be added soon. Stay tuned!
 ## How to use Bloc++?
 
 - [[User Manual]]
+- [[Developer Documentation]]
 
