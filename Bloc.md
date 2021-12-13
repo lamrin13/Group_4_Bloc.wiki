@@ -1,5 +1,3 @@
-# Bloc++
-
 ## What is Bloc++?
 
 Simply put, Bloc++ is a CLI-based editor. Specifically, focusing on the programmers to create and edit code files easily in the command prompt itself. There is a number of features that will be available in this editor. Some of the planned features for the next release are,
